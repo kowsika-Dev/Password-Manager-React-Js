@@ -1,0 +1,61 @@
+.list-type {
+  display: flex;
+  flex-direction: row;
+}
+
+.list-content {
+  display: flex;
+  flex-direction: row;
+  border: 2px solid #b6c3ca;
+  padding: 10px;
+  width: 200px;
+  border-radius: 8px;
+  list-style-type: none;
+}
+
+.website-name-password-details {
+  margin-left: 15px;
+}
+
+.delete-button {
+  display: flex;
+  flex-direction: row;
+  justify-content: right;
+  align-items: center;
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+
+.delete {
+  color: #ffffff;
+  height: 15px;
+  margin-top: 30px;
+}
+
+.initial-section {
+  color: white;
+  background-color: #f59e0b;
+  border-radius: 60px;
+  padding: 20px;
+  padding-top: 30px;
+  padding-bottom: 25px;
+  height: 30px;
+  font-family: Roboto;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.content {
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.star-image {
+  height: 10px;
+}
